@@ -34,7 +34,7 @@ If you provide both a sentry hash and a valid Steam Guard code, the hash will be
 
 ## CMsgClientUpdateMachineAuthResponse
 
-* `sha_sentryfile` - SHA1 of `bytes`. (Or of the resulting file? Won't matter until offsets are used.) The only field required for a response.
+* `sha_file` - SHA1 of `bytes`. (Or of the resulting file? Won't matter until offsets are used.) The only field required for a response.
 
 ## CMsgClientPersonaState
 
