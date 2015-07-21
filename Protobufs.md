@@ -7,6 +7,7 @@ Feel free to add descriptions for protobufs that aren't currently exposed by nod
 * `account_name` - your Steam login. Required?
 * `password` - required unless `login_key` is used?
 * `auth_code` - Steam Guard code. Must be valid if provided, otherwise the logon will fail. Note that Steam Guard codes expire after a short while.
+* `two_factor_code` - Two-factor authentication code provided by the Steam mobile application. You will have to provide this code every time you log in.
 * `sha_sentryfile` - SHA1 hash of your sentry file. If not provided, Steam will send you a sentry file through the ClientUpdateMachineAuth message (unless a limit for registered sentries is reached? see [#178](https://github.com/seishun/node-steam/issues/178)). If no Steam Guard code is provided, the hash must be already registered with this account, otherwise it's ignored.
 * `login_key` - alternative to `password`?
 
